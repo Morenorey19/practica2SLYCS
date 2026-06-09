@@ -4,5 +4,9 @@
 #include "./include/myinclude.h"
 int main(){
  f();
+<<<<<<< HEAD
 return 2;
+=======
+return 1;
+>>>>>>> ramaConflicto
 }
